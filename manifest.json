@@ -1,0 +1,22 @@
+{
+  "name": "TubeMind AI",
+  "short_name": "TubeMind",
+  "description": "AI-powered YouTube analytics and content generation dashboard.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a060c",
+  "theme_color": "#0a060c",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuATTBiL3gT7T00FADmJSu37ZiUfIZylIqtIrNGDXIU1oG_61ofh87ohhM158b5BzQw4BPRQanMMuGSd52tkGufa3mHY9wfzqX2kDxGy3Jm0fO85sAnpNBXVnbb4vHr85-E_FTZy1sdCJwYY6DNkPKmMy_-7SaIQ18xlbWhxVybaO6Qz2otw_UFJ-OL0fJ-m9sk7zh8Q7cqqGThj5uGYtRKB_8bGYML26gnlKYmNd-jtmi-x-qVYlJhmC6W94uvLXpvBGyLWiFhrDNZZ",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuATTBiL3gT7T00FADmJSu37ZiUfIZylIqtIrNGDXIU1oG_61ofh87ohhM158b5BzQw4BPRQanMMuGSd52tkGufa3mHY9wfzqX2kDxGy3Jm0fO85sAnpNBXVnbb4vHr85-E_FTZy1sdCJwYY6DNkPKmMy_-7SaIQ18xlbWhxVybaO6Qz2otw_UFJ-OL0fJ-m9sk7zh8Q7cqqGThj5uGYtRKB_8bGYML26gnlKYmNd-jtmi-x-qVYlJhmC6W94uvLXpvBGyLWiFhrDNZZ",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
